@@ -1,0 +1,48 @@
+{
+  "concurrency_1": {
+    "requests": 20,
+    "ok": 20,
+    "rejected_429": 0,
+    "other_errors": 0,
+    "p50_s": 0.628,
+    "p95_s": 0.71,
+    "images_per_s": 1.57
+  },
+  "concurrency_4": {
+    "requests": 40,
+    "ok": 40,
+    "rejected_429": 0,
+    "other_errors": 0,
+    "p50_s": 2.476,
+    "p95_s": 2.599,
+    "images_per_s": 1.59
+  },
+  "concurrency_12": {
+    "requests": 60,
+    "ok": 5,
+    "rejected_429": 55,
+    "other_errors": 0,
+    "p50_s": 1.989,
+    "p95_s": 3.079,
+    "images_per_s": 1.56
+  },
+  "rollback_drill": {
+    "failed_requests_before_rollback": 5,
+    "served_by_after": "baseline",
+    "statuses": [
+      502,
+      502,
+      502,
+      502,
+      502,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "broken_images_returned_as_success": 0
+  }
+}

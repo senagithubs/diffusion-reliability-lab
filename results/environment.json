@@ -1,0 +1,8 @@
+{
+  "machine": "arm64",
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "device": "mps",
+  "torch": "2.16.0",
+  "prompts": 16,
+  "seeds": 2
+}

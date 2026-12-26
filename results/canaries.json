@@ -1,0 +1,161 @@
+[
+  {
+    "config": {
+      "version": "same-settings",
+      "steps": 1,
+      "guidance_scale": 0.0,
+      "size": 512,
+      "unet_noise": 0.0
+    },
+    "promote": true,
+    "reasons": [],
+    "base": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.571,
+      "p95_s": 0.606,
+      "clip_mean": 33.78
+    },
+    "candidate": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.574,
+      "p95_s": 0.613,
+      "clip_mean": 33.78
+    },
+    "clip_diff": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "config": {
+      "version": "steps-2",
+      "steps": 2,
+      "guidance_scale": 0.0,
+      "size": 512,
+      "unet_noise": 0.0
+    },
+    "promote": false,
+    "reasons": [
+      "p95 latency 1.39x the live version"
+    ],
+    "base": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.6,
+      "p95_s": 0.944,
+      "clip_mean": 33.78
+    },
+    "candidate": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.772,
+      "p95_s": 1.315,
+      "clip_mean": 33.5
+    },
+    "clip_diff": [
+      -0.28,
+      -0.76,
+      0.13
+    ]
+  },
+  {
+    "config": {
+      "version": "guidance-7.5",
+      "steps": 1,
+      "guidance_scale": 7.5,
+      "size": 512,
+      "unet_noise": 0.0
+    },
+    "promote": false,
+    "reasons": [
+      "p95 latency 1.26x the live version",
+      "CLIP change -2.68 (95% CI -3.93 to -1.43)"
+    ],
+    "base": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.624,
+      "p95_s": 1.154,
+      "clip_mean": 33.78
+    },
+    "candidate": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.774,
+      "p95_s": 1.454,
+      "clip_mean": 31.11
+    },
+    "clip_diff": [
+      -2.68,
+      -3.93,
+      -1.43
+    ]
+  },
+  {
+    "config": {
+      "version": "noise-0.3",
+      "steps": 1,
+      "guidance_scale": 0.0,
+      "size": 512,
+      "unet_noise": 0.3
+    },
+    "promote": false,
+    "reasons": [
+      "CLIP change -10.95 (95% CI -12.05 to -9.79)"
+    ],
+    "base": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.698,
+      "p95_s": 0.797,
+      "clip_mean": 33.78
+    },
+    "candidate": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.537,
+      "p95_s": 0.774,
+      "clip_mean": 22.84
+    },
+    "clip_diff": [
+      -10.95,
+      -12.05,
+      -9.79
+    ]
+  },
+  {
+    "config": {
+      "version": "noise-1.0",
+      "steps": 1,
+      "guidance_scale": 0.0,
+      "size": 512,
+      "unet_noise": 1.0
+    },
+    "promote": false,
+    "reasons": [
+      "CLIP change -14.84 (95% CI -15.94 to -13.67)"
+    ],
+    "base": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.699,
+      "p95_s": 0.814,
+      "clip_mean": 33.78
+    },
+    "candidate": {
+      "n": 32,
+      "bad_rate": 0.0,
+      "p50_s": 0.568,
+      "p95_s": 0.884,
+      "clip_mean": 18.94
+    },
+    "clip_diff": [
+      -14.84,
+      -15.94,
+      -13.67
+    ]
+  }
+]
